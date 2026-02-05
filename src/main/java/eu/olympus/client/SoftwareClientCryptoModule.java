@@ -2,13 +2,9 @@ package eu.olympus.client;
 
 import java.math.BigInteger;
 import java.nio.ByteBuffer;
-import java.security.KeyPair;
-import java.security.KeyPairGenerator;
-import java.security.PrivateKey;
-import java.security.PublicKey;
-import java.security.SecureRandom;
-import java.security.Signature;
+import java.security.*;
 import java.security.spec.ECGenParameterSpec;
+import java.security.spec.RSAPublicKeySpec;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
@@ -79,7 +75,10 @@ public class SoftwareClientCryptoModule implements ClientCryptoModule{
 	
 	@Override
 	public PublicKey getStandardRSAkey() throws Exception{
-		return new RSAPublicKeyImpl(modulus, new BigInteger("65537"));
+		RSAPublicKeySpec spec = new RSAPublicKeySpec(modulus, new BigInteger("65537"));
+		KeyFactory keyFactory = KeyFactory.getInstance("RSA");
+		return keyFactory.generatePublic(spec);
+		// return new RSAPublicKeyImpl(modulus, new BigInteger("65537"));
 	}
 
 	@Override

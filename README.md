@@ -3,6 +3,8 @@ This Version is only a local copy provided by Tore Frederiksen and may not be fi
 
 Following Changes have been made:
 - Adding this Pretext to the README
+- Ported to Java 1.8
+- Added Dependency to repository
 
 The original content of the README follows:
 
