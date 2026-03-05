@@ -1,3 +1,11 @@
+This is only a mirror of the original Repository. The source code was provided by Tore Frederiksen since the original copy is no longer online.
+This Version is only a local copy provided by Tore Frederiksen and may not be finished.
+
+Following Changes have been made:
+- Adding this Pretext to the README
+
+The original content of the README follows:
+
 PESTO
 ===========
 This PESTO (ProactivEly Secure diStributed single sign-On) project allows you to run a distributed Single Sign-On REST server. These servers will collaboratively construct a distributed RSA-signed JWT, which can be combined on the client to a standard JWT. This JWT can be verified by, for example the Auth0 library. 
